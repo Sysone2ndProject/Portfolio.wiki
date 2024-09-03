@@ -1,6 +1,6 @@
 # 코드 스타일 통일
 ```
-intellij -> google java style guide 이용, Tab size -> 4로 고정
+intellij -> google java style guide 이용, Tab size,indent size -> 4로 고정
 vsCode -> Prettier 기본설정 적용 
 ```
 # 커밋 컨벤션
