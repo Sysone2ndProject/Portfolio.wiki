@@ -21,7 +21,12 @@ Perf: (성능 개선)
 Chore: (그 외 자잘한 수정)
 ```
 
+
 # 이슈 템플릿
+
+이슈에 따른 브랜치 명은 다음을 따릅니다.
+> [메인작업내용]/[간략한 작업 내용]-[이슈번호]
+> ex) feature/front-myProfile-1
 
 ## 기능 추가
 
@@ -58,4 +63,3 @@ Chore: (그 외 자잘한 수정)
 
 > `feature`, `refactor`, `fix` -> `main`
 
-* Merge 방식은 squash and merge 방식으로 진행했다.
