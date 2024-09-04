@@ -25,8 +25,8 @@ Chore: (그 외 자잘한 수정)
 # 이슈 템플릿
 
 이슈에 따른 브랜치 명은 다음을 따릅니다.
-> [feature]-[이슈번호]/[간략한 작업 내용]
-> ex) feature-1/front-myProfile
+> [feature]/[이슈번호]-[간략한 작업 내용]
+> ex) feature/1-front-myProfile
 
 ## 기능 추가
 
